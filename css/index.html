@@ -1,0 +1,154 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            background-color: blue;
+            color: white;
+        }
+
+        div p:first-child {
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Dolor, odio atque deleniti commodi ipsa beatae quia cum delectus temporibus?
+            Ducimus voluptatem suscipit neque eos, a minima quae dolorum vitae sequi.
+        </p>
+        <p>
+            I am another para
+        </p>
+        <p>i am also another para</p>
+
+    </div>
+    <div>
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Dolor, odio atque deleniti commodi ipsa beatae quia cum delectus temporibus?
+            Ducimus voluptatem suscipit neque eos, a minima quae dolorum vitae sequi.
+        </p>
+        <p>
+            I am another para
+        </p>
+        <p>i am also another para</p>
+
+    </div>
+
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 12px;
+        }
+
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            height: 10vh;
+            margin: auto;
+            background-color: aquamarine;
+        }
+
+        .container {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            /* height: 80vh; */
+            min-height: 80vh;
+            margin: 23px auto;
+            font-size: 18px;
+            background-color: aquamarine;
+        }
+
+        .container>div {
+            font-size: 2em;
+            border: 2px solid red;
+            width: 50%;
+        }
+
+        .container>div>div {
+            border: 2px solid blue;
+            width: 50%;
+        }
+
+        .mycont {
+            border: 2px solid black;
+            box-sizing: border-box;
+            margin: 23px auto;
+            color: rgb(0, 0, 0);
+            font-size: 22px;
+            /* width: 100vmin; */
+            width: 80vw;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units -->
+    <div class="box">
+        This is a box
+    </div>
+
+    <div class="container">
+        <div>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perferendis necessitatibus quia quod iste dolorem
+            voluptatem fuga quidem aspernatur. Nihil ipsa sint quae, beatae explicabo saepe impedit laboriosam magni
+            cupiditate expedita voluptates consequatur odit veritatis dolorum doloribus. Iure nemo odit dicta, delectus,
+            modi reiciendis maiores ut quo adipisci libero quam laboriosam nihil voluptate natus nobis earum ad?
+
+            <div>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Libero omnis voluptas est aliquam, dolores rem
+                laudantium nulla maiores odio fugit, totam voluptatem saepe!
+            </div>
+        </div>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Recusandae dolores optio vero voluptatum numquam quasi
+        dolor architecto hic perferendis voluptas aliquid nulla omnis dolorem iste, reprehenderit minus quaerat sed.
+        Quam assumenda modi magnam. Provident perspiciatis, accusantium ratione beatae consectetur temporibus libero
+        velit! Repudiandae soluta eveniet repellendus assumenda, harum numquam amet aliquam dignissimos accusantium sit
+        necessitatibus itaque doloribus consequatur beatae odio distinctio debitis labore veniam tempore quis aliquid
+        cumque perspiciatis accusamus aperiam? Consequuntur ullam consectetur laboriosam tenetur aliquam velit pariatur
+        iusto molestiae iure labore sit mollitia, consequatur sapiente voluptatem dolores nemo, earum aut ab et magni
+        harum natus officiis! Illo quis ipsum iste minus, maiores magnam quisquam ipsa necessitatibus et ipsam,
+        voluptatum, eaque odio perferendis dolorum error optio dolore libero. Recusandae veritatis praesentium eveniet
+        impedit ut tenetur tempora quas beatae laboriosam facere. Doloremque nemo voluptates temporibus dolores ex
+        suscipit, ad officia a atque, minima eius, exercitationem voluptatibus! Aliquid eligendi dolore in temporibus ut
+        dolorum fuga voluptatibus architecto rerum ipsa porro repudiandae sapiente optio, ullam tenetur totam cumque
+        commodi esse quibusdam facilis maiores veniam praesentium cupiditate. Explicabo, veritatis? Veritatis amet odit
+        perferendis, ut mollitia voluptatum quas debitis optio consequatur, totam excepturi enim earum non in. Itaque
+        consequuntur nostrum iure distinctio tempore!
+    </div>
+
+    <div class="mycont">
+        I am another container
+    </div>
+</body>
+
+</html>
